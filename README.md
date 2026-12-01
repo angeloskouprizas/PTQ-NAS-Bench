@@ -6,15 +6,15 @@
 
 ## 📖 Abstract
 
-## Abstract
-
 This paper presents **PTQ-NAS-Bench**, a multi-scheme Post-Training Quantization (PTQ) extension of the NAS-Bench-201 Neural Architecture Search (NAS) benchmark, and **PTQ-CoNAQ**, a reference BitOps-constrained architecture-scheme search pipeline with downstream hardware mapping.
 
 **PTQ-NAS-Bench** releases ground-truth quantized accuracy—both after PTQ and two epochs of fine-tuning—for up to **15,625 CIFAR-10 architectures** under four PTQ schemes with 8-bit and sub-8-bit weights and activations, obtained through a 324-configuration PTQ sweep.
 
 **PTQ-CoNAQ** scores candidates with a zero-cost PTQ sensitivity metric, ranks them per scheme, and exports the top ten candidates across schemes based on a hardware cost budget for mapping to edge accelerators. Our reference metric, the **Quantization Noise Proxy (QNP)**, attains Spearman correlations of **−0.69, −0.71, and −0.43** over all measured architectures against measured accuracy at 8-bit, 4-bit, and 2-bit-weight schemes, respectively. Meanwhile, our scheme-selection policy achieves a mean accuracy regret of **2.44 points** against an oracle at **0.25 GBitOps**, compared to 4.98 for random selection.
 
-Overall, the results reveal that QNP does not improve upon FP32 accuracy and BitOps, while a *most-expensive-feasible* scheme policy performs better at every budget. Together, these contributions establish a reproducible foundation for hardware-aware NAS under realistic deployment precision.
+Overall, the results reveal that QNP does not improve upon FP32 accuracy and BitOps, while a *most-expensive-feasible* scheme policy performs better at every budget. Together, these contributions establish a reproducible foundation for hardware-aware NAS under realistic deployment precision, and a baseline that quantization proxies must surpass.
+
+Paper link: [https://arxiv.org/abs/2611.39003](https://arxiv.org/abs/2611.39003)
 
 <p align="center">
   <img src="Figures/Architecture.png" alt="PTQ-CoNAQ Overview Pipeline" width="85%">
